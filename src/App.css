@@ -20,7 +20,7 @@ body {
 }
 
 
-/* Contenedor principal */
+
 .container {
   width: 90%;
   max-width: 750px;
@@ -28,7 +28,7 @@ body {
 }
 
 
-/* Título */
+
 .titulo {
   text-align: center;
   color: #1e40af;
@@ -38,7 +38,7 @@ body {
 }
 
 
-/* Buscador */
+
 .buscador {
   margin-bottom: 20px;
 }
@@ -61,7 +61,7 @@ body {
 }
 
 
-/* Formulario */
+
 .formulario {
   background: rgba(255,255,255,0.95);
   padding: 28px;
@@ -96,7 +96,7 @@ body {
 }
 
 
-/* Botón guardar */
+
 .boton-guardar {
   width: 100%;
   padding: 14px;
@@ -115,7 +115,7 @@ body {
 }
 
 
-/* Tarjetas de contactos */
+
 .contacto {
   background: white;
   padding: 22px;
@@ -144,7 +144,7 @@ body {
 }
 
 
-/* Botones */
+
 .acciones {
   display: flex;
   gap: 10px;
@@ -182,7 +182,7 @@ body {
 }
 
 
-/* Mensajes de error */
+
 .mensaje-error {
   background: #fee2e2;
   color: #b91c1c;
@@ -192,7 +192,7 @@ body {
 }
 
 
-/* Animación general de botones */
+
 button {
   transition: all 0.3s ease;
 }
@@ -203,7 +203,7 @@ button:hover {
 }
 
 
-/* Lista */
+
 .lista-contactos {
   display: flex;
   flex-direction: column;
@@ -211,7 +211,7 @@ button:hover {
 }
 
 
-/* Responsive */
+
 @media (max-width: 600px) {
 
   .container {
